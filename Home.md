@@ -173,6 +173,8 @@ The system utilizes Firebase for secure, real-time data management and app logic
 |          | **Total Weight (Sprint 1)**                                                     |                    | **10** |
 
 ---
+| Sprint 2 | User Story                                                                      | Person Responsible | Weight |
+|----------|----------------------------------------------------------------------------------|--------------------|--------|
 | Sprint 2 | Upgrade to Premium – A user can connect with a dietitian.                       | Surekha            | 4      |
 | Sprint 2 | Dietitian Meal Plan – Dietitian assigns personalized meal plans.                | Sanchita           | 3      |
 | Sprint 2 | Notification System – User gets reminders for meals, water, and activity.       | Maheep             | 3      |
