@@ -13,7 +13,7 @@ Smart Diet is a mobile application aimed at helping users achieve their health g
 - **Dietitians**
 
 The app offers:
-- AI-generated meal plans for Free users  
+- meal plans for Free users  
 - Manually curated meal plans by verified dietitians for Premium users  
 
 The primary goal is to provide a flexible, intuitive, and effective platform for dietary planning and healthy lifestyle support.
@@ -26,14 +26,14 @@ The primary goal is to provide a flexible, intuitive, and effective platform for
 - **Firebase Authentication**  
   - Email/Password  
 - **Role-Based Access**  
-  - **Regular Users**: Access onboarding, AI meal plans, recipes, reminders  
+  - **Regular Users**: Access onboarding,  meal plans, recipes, reminders  
   - **Premium Users**: Access chat with dietitians and personalized meal plans  
   - **Dietitians**: Manage Premium users, curate plans, give feedback  
 
 ---
 
 ### 🍽 Meal Plan Management  
-- **AI-Generated Plans (Free Users)**  
+- **Generated Meal Plans (Free Users)**  
   - Based on goals, preferences, allergies using predefined logic or Nutrition API  
 - **Dietitian-Curated Plans (Premium Users)**  
   - Created via dietitian dashboard with editing, tracking, and feedback features  
@@ -56,9 +56,7 @@ The primary goal is to provide a flexible, intuitive, and effective platform for
 ### 📤 PDF Generation and Data Export  
 - Users can export:  
   - Health data  
-  - Meal history  
-  - Preferences  
-- Formats: **CSV** and **PDF**  
+- Formats: **PDF**  
 
 ---
 
@@ -68,7 +66,7 @@ The primary goal is to provide a flexible, intuitive, and effective platform for
 ---
 
 ### 📊 Analytics Dashboard *(Future Scope)*  
-- Visual progress tracking via charts (MPAndroidChart)
+- Visual progress tracking via charts 
 
 ---
 
@@ -76,9 +74,8 @@ The primary goal is to provide a flexible, intuitive, and effective platform for
 
 - **Version Control**: GitHub  
 - **Communication**: Discord  
-- **Documentation**: Google Docs, GitHub Wiki  
-- **Database**: Firebase Firestore  
-- **PDF Generation**: AndroidPdfLibrary  
+- **Documentation**: GitHub Wiki  
+- **Database**: Firebase Firestore   
 
 ---
 
@@ -110,24 +107,44 @@ The primary goal is to provide a flexible, intuitive, and effective platform for
 
 ## 🧾 Meeting Minutes – *27 May 2025*
 
-### 👤 **Sanchita**  
-- **Q1:** Finalized idea (diet plan app chosen)  
-- **Q2:** Will give rough meal plan structure  
-- **Q3:** Might need help with AI generation (currently okay)
+## 🧾 Meeting Minutes – 27 May 2025
+
+### 👤 Sanchita
+
+- **Q1: What have I contributed since the last time we met?**  
+  A1: Finalized the project idea (considered diet plan, notes app, and library app — chose diet plan).
+
+- **Q2: What will I contribute before the next meeting?**  
+  A2: Provide a rough structure of the meal plan.
+
+- **Q3: What am I stuck with that the team can help me with?**  
+  A3: Need to explore generation diet plans. So far, everything is going well.
 
 ---
 
-### 👤 **Surekha Jaidka**  
-- **Q1:** Finalized idea (diet plan app chosen)  
-- **Q2:** Will share Figma survey structure (age, weight, goals, allergies)  
-- **Q3:** No current blockers
+### 👤 Surekha Jaidka
+
+- **Q1: What have I contributed since the last meeting?**  
+  A1: Finalized the project idea (considered diet plan, notes app, and library app — chose diet plan).
+
+- **Q2: What will I contribute before the next meeting?**  
+  A2: Share a Figma structure where the user fills out a survey (age, weight, goals, allergies) to personalize their meal plans.
+
+- **Q3: What am I stuck with that the team can help me with?**  
+  A3: No blockers at the moment — everything is going smoothly.
 
 ---
 
-### 👤 **Maheep**  
-- **Q1:** Finalized idea (diet plan chosen over notes/library apps)  
-- **Q2:** Will provide login and sign-up screens  
-- **Q3:** No blockers right now
+### 👤 Maheep
+
+- **Q1: What have I contributed since the last meeting?**  
+  A1: Finalized the project idea (considered diet plan, notes app, and library app — initially leaned towards library app).
+
+- **Q2: What will I contribute before the next meeting?**  
+  A2: I will design and implement the login and sign-up pages.
+
+- **Q3: What am I stuck with that the team can help me with?**  
+  A3: Everything is going fine so far. Confident in building the login and sign-up features.
 
 ---
 
@@ -139,7 +156,7 @@ The primary goal is to provide a flexible, intuitive, and effective platform for
 |--------------------------------------------|----------|--------|
 | Sign up/Login via Email or Google          | Maheep   | 3      |
 | Complete onboarding survey                 | Surekha  | 3      |
-| View weekly AI-generated meal plan         | Sanchita | 4      |
+| View weekly generated meal plan            | Sanchita | 4      |
 | **Total**                                  |          | **10** |
 
 ---
