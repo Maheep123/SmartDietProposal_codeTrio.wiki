@@ -171,6 +171,9 @@ The system utilizes Firebase for secure, real-time data management and app logic
 | Sprint 1 | Complete Onboarding – A user fills out a survey to personalize meal plans.      | Surekha            | 3      |
 | Sprint 1 | View AI Meal Plan – A user receives a weekly AI-generated meal plan.            | Sanchita           | 4      |
 |          | **Total Weight (Sprint 1)**                                                     |                    | **10** |
+
+--
+
 | Sprint 2 | Upgrade to Premium – A user can connect with a dietitian.                       | Surekha            | 4      |
 | Sprint 2 | Dietitian Meal Plan – Dietitian assigns personalized meal plans.                | Sanchita           | 3      |
 | Sprint 2 | Notification System – User gets reminders for meals, water, and activity.       | Maheep             | 3      |
