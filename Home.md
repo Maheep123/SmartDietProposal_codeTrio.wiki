@@ -91,16 +91,12 @@ The primary goal is to provide a flexible, intuitive, and effective platform for
   - `planId`, `userId`, `type`, `goal`, `meals`, `startDate`, `endDate`, `feedback`  
 - **Recipes**  
   - `recipeId`, `title`, `ingredients`, `instructions`, `nutritionInfo`, `imageURL`  
-- **Notifications**  
-  - `notificationId`, `userId`, `type`, `time`, `isActive`  
-- **Subscriptions**  
-  - `subscriptionId`, `userId`, `planType`, `startDate`, `expiryDate`  
 
 ### Firebase Suite Used  
-- **Authentication**: Email/Password, Google  
+- **Authentication**: Email/Password
 - **Cloud Messaging**: Notifications  
 - **Cloud Functions**: Plan generation, notifications, PDFs  
-- **Storage**: Profile pics, recipes, exports  
+- **Storage**: Recipes, exports  
 
 ---
 
@@ -109,16 +105,8 @@ The primary goal is to provide a flexible, intuitive, and effective platform for
 ### ✅ In Scope  
 - Role-based access  
 - Real-time meal updates  
-- AI + dietitian meal plans  
+- dietitian meal plans  
 - Notifications and PDF export  
-
-### ❌ Out of Scope  
-- Online payments  
-- Fitness device sync  
-- Video/chat calls  
-- Medical diagnostics  
-
----
 
 ## 🧾 Meeting Minutes – *27 May 2025*
 
