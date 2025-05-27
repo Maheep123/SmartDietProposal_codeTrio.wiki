@@ -1,4 +1,4 @@
-"""
+
 # Project Proposal - CSTP 2205
 
 ## Project Title
@@ -179,4 +179,4 @@ The system utilizes Firebase for secure, real-time data management and app logic
 | Sprint 3 | PDF Export – User can export meal plans and health info.                        | Maheep             | 4      |
 | Sprint 3 | Edit Preferences – User can update profile and diet settings.                   | Surekha            | 3      |
 |          | **Total Weight (Sprint 3)**                                                     |                    | **10** |
-"""
+
